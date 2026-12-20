@@ -6,5 +6,6 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 find . -name '*.b64' -type f | while read -r f; do
   base64 -d "$f" > "${f%.b64}"
+  rm "$f"
   echo "decoded ${f%.b64}"
 done
