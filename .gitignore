@@ -59,3 +59,8 @@ windows/installer/Output/
 **/key.properties
 **/*.jks
 **/*.keystore
+
+# Signing and native core (never commit)
+*.jks
+*.keystore
+android/libs/*.aar
