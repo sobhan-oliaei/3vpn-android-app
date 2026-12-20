@@ -83,7 +83,7 @@ flutter build appbundle --release --target-platform android-arm,android-arm64,an
 VLESS/VMess/Trojan/Shadowsocks، Reality/uTLS، XHTTP و Clash API نگه داشته شده‌اند؛
 gVisor، QUIC (Hysteria2/TUIC)، WireGuard/AmneziaWG، TrustTunnel و افزونه‌های lx حذف شده‌اند.
 فایل هسته در `android/libs/libbox-lx-slim.aar` است و با اسکریپت `scripts/build-slim-core.sh`
-دوباره ساخته می‌شود (در فایل زیپ سورس نیست). اسکن QR هم با ZXing انجام می‌شود، نه ML Kit.
+دوباره ساخته می‌شود (در فایل زیپ سورس نیست). اسکن QR هم با ZXing انجام می‌شود.
 
 ## نسخه ویندوز
 
